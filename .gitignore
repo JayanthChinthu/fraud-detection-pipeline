@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+mlruns/
+models/
+data/
+*.pkl
+.DS_Store
